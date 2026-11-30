@@ -19,6 +19,7 @@ jobs:
           node scripts/verify-appearance.mjs
           node scripts/build-wallpaper-catalog.mjs
           node scripts/home-about.mjs
+          node scripts/verify-sitemaps.mjs
           git diff --exit-code
       - name: Install browser test tools
         run: |

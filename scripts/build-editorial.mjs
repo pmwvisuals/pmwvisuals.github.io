@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { buildSitemaps } from './build-sitemaps.mjs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { siteRoot, origin, loadCatalog, categoryKey, decode, escapeHtml as e, json } from './editorial/catalog.mjs';
@@ -226,17 +227,7 @@ function directory() {
   write(file,html);
 }
 
-function sitemap() {
-  // Reviewed pages are prioritized; nonlisted pages remain linked and indexable.
-  const old=fs.readFileSync(path.join(siteRoot,'sitemap.xml'),'utf8');
-  const entries=[...old.matchAll(/<url>\s*<loc>(.*?)<\/loc>([\s\S]*?)<\/url>/g)];
-  const metadataByUrl=new Map(entries.map(([,url,metadata])=>[decode(url),metadata.trim()]));
-  const platform=entries.filter(([,url])=>!url.includes('/wallpapers/')&&url!==origin+'/'&&url!==origin+'/pmw-studio.html');
-  const roots=[origin+'/',origin+'/wallpapers/',...collections.map(c=>`${origin}/wallpapers/${c.slug}/`),...PILOT_PATHS.map(file=>itemFor(file).canonical)];
-  const urls=roots.map(url=>`  <url><loc>${e(url)}</loc>${metadataByUrl.get(url)??'<lastmod>2026-10-06</lastmod>'}</url>`)
-    .concat(platform.map(([,url,rest])=>`  <url><loc>${e(decode(url))}</loc>${rest.trim()}</url>`));
-  write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<!-- Focused on collection hubs and visually reviewed artwork. See docs/editorial-refactor-plan.md. Other detail pages remain indexable and internally linked. -->\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
-}
+function sitemap() { buildSitemaps(); }
 
 function removeInterstitials() {
   for(const file of ['index.html','pmw-studio.html','tools/index.html','tools/image-converter/index.html','tools/image-compressor/index.html']) {

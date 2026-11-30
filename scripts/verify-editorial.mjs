@@ -72,7 +72,7 @@ for(const file of files) {
 check(fs.readFileSync(path.join(siteRoot,'robots.txt'),'utf8').includes('Allow: /'),'robots.txt no longer allows crawling');
 check(!fs.readFileSync(path.join(siteRoot,'sw.js'),'utf8').includes('importScripts'),'Advertising worker still imports remote code');
 if(!pilot) {
-  const sitemap=fs.readFileSync(path.join(siteRoot,'sitemap.xml'),'utf8');
+  const sitemap=['sitemap.xml','sitemap-wallpapers.xml'].map(file=>fs.readFileSync(path.join(siteRoot,file),'utf8')).join('\n');
   const urls=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>decode(m[1]));
   check(urls.length===new Set(urls).size,'Duplicate sitemap URLs');
   check(!urls.includes(origin+'/pmw-studio.html'),'Studio sitemap entry returned');
