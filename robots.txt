@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://pmwvisuals.com/sitemap.xml
+Sitemap: https://pmwvisuals.com/sitemap-wallpapers.xml

@@ -68,8 +68,7 @@
         ["Terms of Service", "terms.html"],
         ["Cookie Policy", "cookie-policy.html"],
         ["Image License", "license.html"],
-        ["Return Money Policy", "returnmoney-policy.html"],
-        ["Sitemap", "sitemap.xml"]
+        ["Return Money Policy", "returnmoney-policy.html"]
       ]
     }
   ];
