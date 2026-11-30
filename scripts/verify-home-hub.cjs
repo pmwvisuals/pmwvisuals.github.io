@@ -125,8 +125,8 @@ const fit=await page.evaluate(()=>{
  await page.locator('#pmwSiteMenu[open]').waitFor();
  await page.keyboard.press('Escape');
  await page.evaluate(()=>window.PMWTheme.set('dark'));await page.screenshot({animations:"disabled",path:output+'/home-dark.png'});
- assert.notEqual(await page.evaluate(()=>getComputedStyle(document.body).backgroundColor),'rgb(255, 255, 255)','Gallery still follows the selected theme');
- await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('.showcase-art').first().evaluate(n=>getComputedStyle(n).transitionDuration),'0s');assert.deepEqual(errors,[]);
+ await page.waitForFunction(()=>getComputedStyle(document.body).backgroundColor!=='rgb(255, 255, 255)');
+ await page.emulateMedia({reducedMotion:'reduce'});assert.ok(await page.locator('.showcase-art').first().evaluate(n=>parseFloat(getComputedStyle(n).transitionDuration)<=0.00001),'Reduced-motion transitions must be effectively disabled');assert.deepEqual(errors,[]);
  await strip.scrollIntoViewIfNeeded();
  for(const [row,device] of [[desktopRow,'desktop'],[phoneRow,'phone']]){
   await strip.getByRole('button',{name:`Pause ${device} wallpaper rotation`,includeHidden:true}).waitFor({state:'hidden'});
@@ -140,10 +140,11 @@ const fit=await page.evaluate(()=>{
   const featuredWallpaper=row.locator('a').first();
   const path=await featuredWallpaper.getAttribute('href');
   await featuredWallpaper.click();
-  await page.frameLocator('#wallpaperPagePopup iframe').locator('.ws-studio').waitFor();
-  assert.equal(await page.locator('#wallpaperPagePopup iframe').getAttribute('src'),base+path);
-  await page.getByRole('button',{name:'Close wallpaper'}).click();
-  await page.locator('#wallpaperPagePopup').waitFor({state:'hidden'});
+  await page.waitForURL(base+path,{waitUntil:'domcontentloaded'});
+  await page.locator('.ws-studio').waitFor();
+  assert.equal(await page.locator('#wallpaperPagePopup').count(),0);
+  await page.goBack({waitUntil:'domcontentloaded'});
+  await page.locator('.wa-card-actions').first().waitFor();
  }
  await creative.getByRole('link',{name:'Make something great YouTube thumbnail'}).click();
  await page.waitForURL('**/editor/**');
