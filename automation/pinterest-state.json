@@ -2920,17 +2920,41 @@
       "title": "Blue Phoenix over Stormy Ocean",
       "board": "Dark Fantasy Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/blue-phoenix-over-stormy-ocean.html"
-    }
-  },
-  "failures": {
+    },
     "mobile:chatgpt-image-jun-2-2026-10-10-02-pm-a7a3yb": {
-      "attempts": 10,
-      "last_error": "Pinterest API POST /pins failed: HTTP 429: {'code': 9, 'message': 'Sorry! We blocked this link because it may lead to spam.', 'details': {'source_field': None}}",
-      "last_attempt_at": "2026-12-02T03:13:28.144673+00:00",
+      "pin_id": "1143984742889354791",
+      "posted_at": "2026-12-03T07:57:42.904897+00:00",
+      "device": "mobile",
       "title": "Desert Flowers at Sunrise",
+      "board": "Nature Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/nature/01/desert-flowers-at-sunrise.html"
+    },
+    "mobile:r-d-w-46-fykkzk": {
+      "pin_id": "1143984742889354909",
+      "posted_at": "2026-12-03T08:02:44.314163+00:00",
+      "device": "mobile",
+      "title": "Hot Air Balloon over Sunset Clouds",
+      "board": "Romantic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/romantic/01/hot-air-balloon-over-sunset-clouds.html"
+    },
+    "mobile:chatgpt-image-jun-4-2026-06-11-20-pm-pdsh7l": {
+      "pin_id": "1143984742889355094",
+      "posted_at": "2026-12-03T08:07:46.217176+00:00",
+      "device": "mobile",
+      "title": "Rainbow Eclipse Planet",
+      "board": "Space and Galaxy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/space-and-galaxy/01/rainbow-eclipse-planet.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-03-42-04-pm-un9f1d": {
+      "pin_id": "1143984742889355260",
+      "posted_at": "2026-12-03T08:12:47.481863+00:00",
+      "device": "mobile",
+      "title": "Blue Paw Print on Black",
+      "board": "AMOLED Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/amoled/01/blue-paw-print-on-black.html"
     }
   },
+  "failures": {},
   "daily_success": {
     "2026-10-12": 1,
     "2026-10-13": 12,
@@ -2976,7 +3000,8 @@
     "2026-11-23": 4,
     "2026-11-24": 8,
     "2026-11-25": 8,
-    "2026-11-26": 8
+    "2026-11-26": 8,
+    "2026-12-03": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -2989,5 +3014,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-02T03:13:28.144759+00:00"
+  "updated_at": "2026-12-03T08:12:47.481908+00:00"
 }
