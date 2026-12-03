@@ -32,6 +32,7 @@ jobs:
         run: |
           export PMW_PLAYWRIGHT_MODULE="$RUNNER_TEMP/pmw-qa/node_modules/playwright"
           export PMW_PNG_MODULE="$RUNNER_TEMP/pmw-qa/node_modules/pngjs"
+          node scripts/verify-ad-click.cjs
           node scripts/verify-wallpaper-cards.cjs
           node scripts/verify-creative-browser.cjs
           node scripts/verify-wallpaper-studio.cjs

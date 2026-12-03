@@ -25,6 +25,12 @@ async function launch(chromium){
  const newContext=browser.newContext.bind(browser);
  browser.newContext=async options=>{
   const context=await newContext(options);await routeFiles(context);
+  // Existing workflow checks exercise the popup-blocked fallback. The dedicated
+  // ad-click check verifies successful redirects and the cooldown separately.
+  await context.addInitScript(()=>{
+    const open=window.open.bind(window);
+    window.open=(url,target,...options)=>url==='about:blank'&&target==='_blank'?null:open(url,target,...options);
+  });
   if(process.env.PMW_CAPTURE_DOWNLOADS)await context.addInitScript(()=>{
     const blobs=new Map(),original=URL.createObjectURL.bind(URL);window.__pmwDownloads=[];
     URL.createObjectURL=blob=>{const url=original(blob);blobs.set(url,blob);return url;};
