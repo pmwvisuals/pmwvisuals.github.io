@@ -2956,9 +2956,9 @@
   },
   "failures": {
     "mobile:chatgpt-image-jun-10-2026-07-18-51-pm-hey6en": {
-      "attempts": 9,
+      "attempts": 10,
       "last_error": "Pinterest API POST /pins failed: HTTP 429: {'code': 9, 'message': 'Sorry! We blocked this link because it may lead to spam.', 'details': {'source_field': None}}",
-      "last_attempt_at": "2026-12-08T18:53:00.667034+00:00",
+      "last_attempt_at": "2026-12-09T15:10:45.010294+00:00",
       "title": "Girl in An Aquarium Tunnel with Whales",
       "link": "https://pmwvisuals.com/wallpapers/anime/01/girl-in-an-aquarium-tunnel-with-whales.html"
     }
@@ -3022,5 +3022,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-08T18:53:00.667074+00:00"
+  "updated_at": "2026-12-09T15:10:45.010332+00:00"
 }
