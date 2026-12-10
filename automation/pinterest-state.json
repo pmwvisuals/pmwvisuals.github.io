@@ -2952,17 +2952,41 @@
       "title": "Blue Paw Print on Black",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/blue-paw-print-on-black.html"
-    }
-  },
-  "failures": {
+    },
     "mobile:chatgpt-image-jun-10-2026-07-18-51-pm-hey6en": {
-      "attempts": 10,
-      "last_error": "Pinterest API POST /pins failed: HTTP 429: {'code': 9, 'message': 'Sorry! We blocked this link because it may lead to spam.', 'details': {'source_field': None}}",
-      "last_attempt_at": "2026-12-09T15:10:45.010294+00:00",
+      "pin_id": "1143984742889931949",
+      "posted_at": "2026-12-10T17:02:17.868912+00:00",
+      "device": "mobile",
       "title": "Girl in An Aquarium Tunnel with Whales",
+      "board": "Anime Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/anime/01/girl-in-an-aquarium-tunnel-with-whales.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-54-55-pm-roh07j": {
+      "pin_id": "1143984742889932302",
+      "posted_at": "2026-12-10T17:07:19.680002+00:00",
+      "device": "mobile",
+      "title": "Samurai Watching Cloud Dragon at Sunset",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-watching-cloud-dragon-at-sunset.html"
+    },
+    "mobile:d-f-w-36-zlh2qu": {
+      "pin_id": "1143984742889932650",
+      "posted_at": "2026-12-10T17:12:21.220574+00:00",
+      "device": "mobile",
+      "title": "Gothic Cathedral Aisle",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/gothic-cathedral-aisle.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-23-pm-2-v6zzck": {
+      "pin_id": "1143984742889932982",
+      "posted_at": "2026-12-10T17:17:23.008283+00:00",
+      "device": "mobile",
+      "title": "Blue Sea Dragon Beneath Full Moon",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/blue-sea-dragon-beneath-full-moon.html"
     }
   },
+  "failures": {},
   "daily_success": {
     "2026-10-12": 1,
     "2026-10-13": 12,
@@ -3009,7 +3033,8 @@
     "2026-11-24": 8,
     "2026-11-25": 8,
     "2026-11-26": 8,
-    "2026-12-03": 4
+    "2026-12-03": 4,
+    "2026-12-10": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3022,5 +3047,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-09T15:10:45.010332+00:00"
+  "updated_at": "2026-12-10T17:17:23.008326+00:00"
 }
