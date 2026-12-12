@@ -3016,6 +3016,38 @@
       "title": "Blue Whale in Deep Space",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/blue-whale-in-deep-space.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-18-45-pm-vyp3pf": {
+      "pin_id": "1143984742890088436",
+      "posted_at": "2026-12-12T17:05:45.808395+00:00",
+      "device": "mobile",
+      "title": "Boatman on A Glowing Jellyfish Sea",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/boatman-on-a-glowing-jellyfish-sea.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-54-51-pm-lps7or": {
+      "pin_id": "1143984742890088787",
+      "posted_at": "2026-12-12T17:10:47.543991+00:00",
+      "device": "mobile",
+      "title": "Samurai by Milky Way Campfire On Floating Cliff",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-by-milky-way-campfire-on-floating-cliff.html"
+    },
+    "mobile:d-f-w-37-r4fgw3": {
+      "pin_id": "1143984742890089232",
+      "posted_at": "2026-12-12T17:15:48.801192+00:00",
+      "device": "mobile",
+      "title": "Cabin by a Moonlit Mountain Stream",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/cabin-by-a-moonlit-mountain-stream.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-29-pm-2-ru2dfx": {
+      "pin_id": "1143984742890089665",
+      "posted_at": "2026-12-12T17:20:50.298896+00:00",
+      "device": "mobile",
+      "title": "Purple Eclipse over Haunted Villages",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/purple-eclipse-over-haunted-villages.html"
     }
   },
   "failures": {},
@@ -3067,7 +3099,8 @@
     "2026-11-26": 8,
     "2026-12-03": 4,
     "2026-12-10": 4,
-    "2026-12-11": 4
+    "2026-12-11": 4,
+    "2026-12-12": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3080,5 +3113,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-11T18:42:16.629824+00:00"
+  "updated_at": "2026-12-12T17:20:50.298936+00:00"
 }
