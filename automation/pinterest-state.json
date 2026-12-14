@@ -3080,6 +3080,38 @@
       "title": "Purple Spider Web in the Dark",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/purple-spider-web-in-the-dark.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-18-38-pm-yvu0eq": {
+      "pin_id": "1143984742890251879",
+      "posted_at": "2026-12-14T17:45:33.089276+00:00",
+      "device": "mobile",
+      "title": "Person in A Forest Treehouse Village",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/person-in-a-forest-treehouse-village.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-48-35-pm-j52ipi": {
+      "pin_id": "1143984742890252164",
+      "posted_at": "2026-12-14T17:50:34.851412+00:00",
+      "device": "mobile",
+      "title": "Samurai under Torii Gate above Clouds",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-under-torii-gate-above-clouds.html"
+    },
+    "mobile:d-f-w-38-pmbws8": {
+      "pin_id": "1143984742890252496",
+      "posted_at": "2026-12-14T17:55:36.781579+00:00",
+      "device": "mobile",
+      "title": "Foggy Pine Forest",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/foggy-pine-forest.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-33-pm-1-ckodra": {
+      "pin_id": "1143984742890252844",
+      "posted_at": "2026-12-14T18:00:38.669212+00:00",
+      "device": "mobile",
+      "title": "Moonlit Mountain Valley with Waterfalls",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/moonlit-mountain-valley-with-waterfalls.html"
     }
   },
   "failures": {},
@@ -3133,7 +3165,8 @@
     "2026-12-10": 4,
     "2026-12-11": 4,
     "2026-12-12": 4,
-    "2026-12-13": 4
+    "2026-12-13": 4,
+    "2026-12-14": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3146,5 +3179,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-13T16:34:14.232776+00:00"
+  "updated_at": "2026-12-14T18:00:38.669258+00:00"
 }
