@@ -1377,9 +1377,9 @@
         const PROGRESSIVE_HIGH_WIDTH = 720;
         const pageParams = new URLSearchParams(window.location.search);
         const requestedCategory = pageParams.get('category');
-        const requestedDevice = pageParams.get('device');
+        const requestedDevice = pageParams.get('device')?.trim().toLowerCase() === 'mobile' ? 'mobile' : 'desktop';
         let activeCategory = 'All';
-        let activeDevice = 'mobile';
+        let activeDevice = 'desktop';
         let activeStyle = 'All';
         let searchQuery = '';
         let authReady = false;
@@ -2445,7 +2445,7 @@
                     : 'All';
             activeDevice = requestedDevice && ['desktop', 'mobile'].includes(normalize(requestedDevice))
                 ? normalize(requestedDevice)
-                : 'mobile';
+                : 'desktop';
             updateCategorySeo(activeCategory);
         }
 
