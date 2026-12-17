@@ -3208,6 +3208,38 @@
       "title": "Blue Lion Portrait",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/blue-lion-portrait.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-18-49-pm-h68ffd": {
+      "pin_id": "1143984742890443261",
+      "posted_at": "2026-12-17T08:40:09.273295+00:00",
+      "device": "mobile",
+      "title": "Girl Riding A Giant Orange Koi",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/girl-riding-a-giant-orange-koi.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-54-27-pm-owvmjo": {
+      "pin_id": "1143984742890443472",
+      "posted_at": "2026-12-17T08:45:10.848105+00:00",
+      "device": "mobile",
+      "title": "Samurai Climbing Stairway into the Milky Way",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-climbing-stairway-into-the-milky-way.html"
+    },
+    "mobile:d-f-w-40-dvyiac": {
+      "pin_id": "1143984742890443669",
+      "posted_at": "2026-12-17T08:50:12.268301+00:00",
+      "device": "mobile",
+      "title": "Raven on a Branch under the Moon",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/raven-on-a-branch-under-the-moon.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-15-pm-ovr6h9": {
+      "pin_id": "1143984742890443779",
+      "posted_at": "2026-12-17T08:55:13.930105+00:00",
+      "device": "mobile",
+      "title": "Blue Battlefield of Swords and Mist",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/blue-battlefield-of-swords-and-mist.html"
     }
   },
   "failures": {},
@@ -3264,7 +3296,7 @@
     "2026-12-13": 4,
     "2026-12-14": 4,
     "2026-12-16": 8,
-    "2026-12-17": 4
+    "2026-12-17": 8
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3277,5 +3309,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-16T22:30:40.383969+00:00"
+  "updated_at": "2026-12-17T08:55:13.930146+00:00"
 }
