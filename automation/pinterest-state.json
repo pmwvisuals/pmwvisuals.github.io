@@ -3272,6 +3272,38 @@
       "title": "Blue Comet Streaking Through Darkness",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/blue-comet-streaking-through-darkness.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-18-42-pm-jmzxrg": {
+      "pin_id": "1143984742890522736",
+      "posted_at": "2026-12-18T08:33:57.429557+00:00",
+      "device": "mobile",
+      "title": "Traveler in A Lantern Valley",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/traveler-in-a-lantern-valley.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-48-37-pm-aef37i": {
+      "pin_id": "1143984742890522933",
+      "posted_at": "2026-12-18T08:38:59.445792+00:00",
+      "device": "mobile",
+      "title": "Samurai Sitting On Crescent Moon over Clouds",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-sitting-on-crescent-moon-over-clouds.html"
+    },
+    "mobile:d-f-w-41-btd0df": {
+      "pin_id": "1143984742890523114",
+      "posted_at": "2026-12-18T08:44:00.772618+00:00",
+      "device": "mobile",
+      "title": "Gothic Castle under a Full Moon",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/gothic-castle-under-a-full-moon.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-35-pm-zzgwt4": {
+      "pin_id": "1143984742890523315",
+      "posted_at": "2026-12-18T08:49:02.677799+00:00",
+      "device": "mobile",
+      "title": "Giant Skull Fortress in Storm Clouds",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/giant-skull-fortress-in-storm-clouds.html"
     }
   },
   "failures": {},
@@ -3328,7 +3360,8 @@
     "2026-12-13": 4,
     "2026-12-14": 4,
     "2026-12-16": 8,
-    "2026-12-17": 12
+    "2026-12-17": 12,
+    "2026-12-18": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3341,5 +3374,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-17T17:00:46.906975+00:00"
+  "updated_at": "2026-12-18T08:49:02.677846+00:00"
 }
