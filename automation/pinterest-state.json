@@ -3336,6 +3336,38 @@
       "title": "Blue Flame on Black",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/blue-flame-on-black.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-18-52-pm-yfnzgt": {
+      "pin_id": "1143984742890603786",
+      "posted_at": "2026-12-19T08:13:51.779571+00:00",
+      "device": "mobile",
+      "title": "Detective in A Dark Blue Neon Alley",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/detective-in-a-dark-blue-neon-alley.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-48-42-pm-sv2jor": {
+      "pin_id": "1143984742890603989",
+      "posted_at": "2026-12-19T08:18:53.506567+00:00",
+      "device": "mobile",
+      "title": "Samurai with Pink Spirit Guardian in Blossoms",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-with-pink-spirit-guardian-in-blossoms.html"
+    },
+    "mobile:d-f-w-42-engtol": {
+      "pin_id": "1143984742890604173",
+      "posted_at": "2026-12-19T08:23:55.132326+00:00",
+      "device": "mobile",
+      "title": "Black Rose with Water Drops",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/black-rose-with-water-drops.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-10-pm-uyvaef": {
+      "pin_id": "1143984742890604392",
+      "posted_at": "2026-12-19T08:28:56.932530+00:00",
+      "device": "mobile",
+      "title": "Purple Crystal Dragon Scales",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/purple-crystal-dragon-scales.html"
     }
   },
   "failures": {},
@@ -3393,7 +3425,8 @@
     "2026-12-14": 4,
     "2026-12-16": 8,
     "2026-12-17": 12,
-    "2026-12-18": 8
+    "2026-12-18": 8,
+    "2026-12-19": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3406,5 +3439,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-18T16:39:36.000741+00:00"
+  "updated_at": "2026-12-19T08:28:56.932571+00:00"
 }
