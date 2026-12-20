@@ -3402,7 +3402,15 @@
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/neon-crown-in-blue-light.html"
     }
   },
-  "failures": {},
+  "failures": {
+    "mobile:chatgpt-image-jun-10-2026-07-19-04-pm-n55hgl": {
+      "attempts": 1,
+      "last_error": "Pinterest API POST /pins failed: HTTP 429: {'code': 9, 'message': 'Sorry! We blocked this link because it may lead to spam.', 'details': {'source_field': None}}",
+      "last_attempt_at": "2026-12-20T08:30:26.574679+00:00",
+      "title": "Samurai at A Campfire over Sunset Mountains",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/samurai-at-a-campfire-over-sunset-mountains.html"
+    }
+  },
   "daily_success": {
     "2026-10-12": 1,
     "2026-10-13": 12,
@@ -3471,5 +3479,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-19T15:46:46.897978+00:00"
+  "updated_at": "2026-12-20T08:30:26.574717+00:00"
 }
