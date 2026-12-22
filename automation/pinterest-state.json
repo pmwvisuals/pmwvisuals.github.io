@@ -3400,17 +3400,41 @@
       "title": "Neon Crown in Blue Light",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/neon-crown-in-blue-light.html"
-    }
-  },
-  "failures": {
+    },
     "mobile:chatgpt-image-jun-10-2026-07-19-04-pm-n55hgl": {
-      "attempts": 4,
-      "last_error": "Pinterest API POST /pins failed: HTTP 429: {'code': 9, 'message': 'Sorry! We blocked this link because it may lead to spam.', 'details': {'source_field': None}}",
-      "last_attempt_at": "2026-12-21T19:52:53.985356+00:00",
+      "pin_id": "1143984742890844132",
+      "posted_at": "2026-12-22T09:17:23.152501+00:00",
+      "device": "mobile",
       "title": "Samurai at A Campfire over Sunset Mountains",
+      "board": "Anime Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/anime/01/samurai-at-a-campfire-over-sunset-mountains.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-48-44-pm-tivc01": {
+      "pin_id": "1143984742890844299",
+      "posted_at": "2026-12-22T09:22:24.751818+00:00",
+      "device": "mobile",
+      "title": "Two Samurai Mirrored under Starry Sunset",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/two-samurai-mirrored-under-starry-sunset.html"
+    },
+    "mobile:d-f-w-43-ccsj8o": {
+      "pin_id": "1143984742890844441",
+      "posted_at": "2026-12-22T09:27:26.920099+00:00",
+      "device": "mobile",
+      "title": "Rainy Neon City Street",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/rainy-neon-city-street.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-13-pm-ypa4ro": {
+      "pin_id": "1143984742890844574",
+      "posted_at": "2026-12-22T09:32:28.328801+00:00",
+      "device": "mobile",
+      "title": "Purple Dragon Wrapped Around A Tower",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/purple-dragon-wrapped-around-a-tower.html"
     }
   },
+  "failures": {},
   "daily_success": {
     "2026-10-12": 1,
     "2026-10-13": 12,
@@ -3466,7 +3490,8 @@
     "2026-12-16": 8,
     "2026-12-17": 12,
     "2026-12-18": 8,
-    "2026-12-19": 8
+    "2026-12-19": 8,
+    "2026-12-22": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3479,5 +3504,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-21T19:52:53.985393+00:00"
+  "updated_at": "2026-12-22T09:32:28.328846+00:00"
 }
