@@ -3496,6 +3496,38 @@
       "title": "Neon Fantasy City under Eclipse",
       "board": "Dark Fantasy Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/neon-fantasy-city-under-eclipse.html"
+    },
+    "mobile:chatgpt-image-jun-2-2026-10-10-23-pm-cmyipi": {
+      "pin_id": "1143984742890952724",
+      "posted_at": "2026-12-23T17:28:32.694973+00:00",
+      "device": "mobile",
+      "title": "Colorful Mountain Meadow Sunset",
+      "board": "Nature Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/nature/01/colorful-mountain-meadow-sunset.html"
+    },
+    "mobile:r-d-w-55-dowmvv": {
+      "pin_id": "1143984742890953028",
+      "posted_at": "2026-12-23T17:33:34.305182+00:00",
+      "device": "mobile",
+      "title": "Heart-shaped Island Lagoon under the Moon",
+      "board": "Romantic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/romantic/01/heart-shaped-island-lagoon-under-the-moon.html"
+    },
+    "mobile:chatgpt-image-jun-4-2026-06-11-45-pm-mrhjci": {
+      "pin_id": "1143984742890953335",
+      "posted_at": "2026-12-23T17:38:35.566795+00:00",
+      "device": "mobile",
+      "title": "Icy Planet Sphere",
+      "board": "Space and Galaxy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/space-and-galaxy/01/icy-planet-sphere.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-03-42-40-pm-1-wck1ft": {
+      "pin_id": "1143984742890953779",
+      "posted_at": "2026-12-23T17:43:36.883232+00:00",
+      "device": "mobile",
+      "title": "Neon Panther Face in Blue and Pink",
+      "board": "AMOLED Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/amoled/01/neon-panther-face-in-blue-and-pink.html"
     }
   },
   "failures": {},
@@ -3556,7 +3588,7 @@
     "2026-12-18": 8,
     "2026-12-19": 8,
     "2026-12-22": 8,
-    "2026-12-23": 4
+    "2026-12-23": 8
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3569,5 +3601,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-23T09:11:27.333603+00:00"
+  "updated_at": "2026-12-23T17:43:36.883277+00:00"
 }
