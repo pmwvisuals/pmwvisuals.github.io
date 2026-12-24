@@ -3528,6 +3528,38 @@
       "title": "Neon Panther Face in Blue and Pink",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/neon-panther-face-in-blue-and-pink.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-19-00-pm-qe90fe": {
+      "pin_id": "1143984742891001651",
+      "posted_at": "2026-12-24T09:03:23.248000+00:00",
+      "device": "mobile",
+      "title": "Sleeping Girl on A Suitcase Above the Clouds",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/sleeping-girl-on-a-suitcase-above-the-clouds.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-54-34-pm-xrhasg": {
+      "pin_id": "1143984742891001828",
+      "posted_at": "2026-12-24T09:08:24.792528+00:00",
+      "device": "mobile",
+      "title": "Samurai under Huge Moon over Lake Town",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-under-huge-moon-over-lake-town.html"
+    },
+    "mobile:d-f-w-45-bp4wda": {
+      "pin_id": "1143984742891002017",
+      "posted_at": "2026-12-24T09:13:27.003487+00:00",
+      "device": "mobile",
+      "title": "Rainy City Skyline Through a Window",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/rainy-city-skyline-through-a-window.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-42-pm-e85hcj": {
+      "pin_id": "1143984742891002222",
+      "posted_at": "2026-12-24T09:18:28.653214+00:00",
+      "device": "mobile",
+      "title": "Black Sun Vortex over Dark Valley",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/black-sun-vortex-over-dark-valley.html"
     }
   },
   "failures": {},
@@ -3588,7 +3620,8 @@
     "2026-12-18": 8,
     "2026-12-19": 8,
     "2026-12-22": 8,
-    "2026-12-23": 8
+    "2026-12-23": 8,
+    "2026-12-24": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3601,5 +3634,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-23T17:43:36.883277+00:00"
+  "updated_at": "2026-12-24T09:18:28.653258+00:00"
 }
