@@ -3624,6 +3624,38 @@
       "title": "Red Stairway to A Glowing Portal",
       "board": "Dark Fantasy Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/red-stairway-to-a-glowing-portal.html"
+    },
+    "mobile:chatgpt-image-jun-2-2026-10-10-41-pm-a1iuza": {
+      "pin_id": "1143984742891096107",
+      "posted_at": "2026-12-25T17:17:21.090178+00:00",
+      "device": "mobile",
+      "title": "Lavender Field Sunset",
+      "board": "Nature Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/nature/01/lavender-field-sunset.html"
+    },
+    "mobile:r-d-w-57-ju9lp1": {
+      "pin_id": "1143984742891096385",
+      "posted_at": "2026-12-25T17:22:22.677736+00:00",
+      "device": "mobile",
+      "title": "Sky Lanterns over a Sunset Valley",
+      "board": "Romantic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/romantic/01/sky-lanterns-over-a-sunset-valley.html"
+    },
+    "mobile:chatgpt-image-jun-4-2026-06-11-52-pm-drpqnu": {
+      "pin_id": "1143984742891096639",
+      "posted_at": "2026-12-25T17:27:24.008249+00:00",
+      "device": "mobile",
+      "title": "Blue Ice Cave under Crescent Moon",
+      "board": "Space and Galaxy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/space-and-galaxy/01/blue-ice-cave-under-crescent-moon.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-03-42-44-pm-tskehb": {
+      "pin_id": "1143984742891097011",
+      "posted_at": "2026-12-25T17:32:25.211313+00:00",
+      "device": "mobile",
+      "title": "Coiled Snake with Blue Glow",
+      "board": "AMOLED Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/amoled/01/coiled-snake-with-blue-glow.html"
     }
   },
   "failures": {},
@@ -3686,7 +3718,7 @@
     "2026-12-22": 8,
     "2026-12-23": 8,
     "2026-12-24": 8,
-    "2026-12-25": 4
+    "2026-12-25": 8
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3699,5 +3731,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-25T09:31:22.572420+00:00"
+  "updated_at": "2026-12-25T17:32:25.211353+00:00"
 }
