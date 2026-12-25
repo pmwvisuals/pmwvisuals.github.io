@@ -149,6 +149,7 @@ const fit=await page.evaluate(()=>{
  }
  // Desktop artwork without a public page uses the same viewer and keeps its download.
  await page.locator('[data-device-value="desktop"]').click();
+ await page.locator('#wallpaperSearch').fill('Enchanted Treehouse City at Sunset');
  const fallbackCard=page.locator('#wallpapersGrid .wa-card-link[data-panel-only="true"]').first();
  await fallbackCard.waitFor();
  const fallbackURL=page.url();
