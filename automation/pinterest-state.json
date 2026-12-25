@@ -3592,6 +3592,38 @@
       "title": "Neon Panther Portrait on Black",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/neon-panther-portrait-on-black.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-18-54-pm-ksvmcn": {
+      "pin_id": "1143984742891072352",
+      "posted_at": "2026-12-25T09:16:18.437123+00:00",
+      "device": "mobile",
+      "title": "Meditating Boy on A Floating Island",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/meditating-boy-on-a-floating-island.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-48-47-pm-xnuyve": {
+      "pin_id": "1143984742891072552",
+      "posted_at": "2026-12-25T09:21:19.812927+00:00",
+      "device": "mobile",
+      "title": "Samurai On Branch Beneath Crescent and Galaxy",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-on-branch-beneath-crescent-and-galaxy.html"
+    },
+    "mobile:d-f-w-46-uaosp7": {
+      "pin_id": "1143984742891072749",
+      "posted_at": "2026-12-25T09:26:20.935052+00:00",
+      "device": "mobile",
+      "title": "Lighthouse in a Stormy Sea",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/lighthouse-in-a-stormy-sea.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-49-pm-2-rgd4ok": {
+      "pin_id": "1143984742891072969",
+      "posted_at": "2026-12-25T09:31:22.572381+00:00",
+      "device": "mobile",
+      "title": "Red Stairway to A Glowing Portal",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/red-stairway-to-a-glowing-portal.html"
     }
   },
   "failures": {},
@@ -3653,7 +3685,8 @@
     "2026-12-19": 8,
     "2026-12-22": 8,
     "2026-12-23": 8,
-    "2026-12-24": 8
+    "2026-12-24": 8,
+    "2026-12-25": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3666,5 +3699,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-24T17:37:50.328530+00:00"
+  "updated_at": "2026-12-25T09:31:22.572420+00:00"
 }
