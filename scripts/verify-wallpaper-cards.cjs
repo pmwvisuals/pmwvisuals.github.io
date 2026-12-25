@@ -47,7 +47,7 @@ function gradientPNG(width,height){
  await open(base+'/');assert.equal(await page.locator('#wallpapersGrid').count(),1);await noOverflow();await shot('home-desktop');checks.push('Compact homepage and detailed About page');
  await open(base+'/?device=desktop#latest-wallpapers');await page.locator('.wa-card-actions').first().waitFor();
  await page.locator('[data-wa-action="preview"]').first().hover();await page.locator('.wa-mini-desktop').waitFor();await page.locator('[data-screen="clean"]').click();assert.equal(await page.locator('.wa-mini-device').getAttribute('data-screen'),'clean');await shot('desktop-preview');await page.keyboard.press('Escape');checks.push('Desktop hover dropdown with clean/desktop screen types');
- await open(base+'/#latest-wallpapers');await page.locator('.wa-card-actions').first().waitFor();await noOverflow();assert.equal(await page.locator('.wa-card-link button,.wa-card-link [role="button"],a a').count(),0);
+ await open(base+'/?device=mobile#latest-wallpapers');await page.locator('.wa-card-actions').first().waitFor();await noOverflow();assert.equal(await page.locator('.wa-card-link button,.wa-card-link [role="button"],a a').count(),0);
  assert.equal(await page.locator('.wa-card-media > button[data-save-wallpaper]').count()>0,true,'Save controls stay independent');
  await page.locator('#wallpaperSearch').fill('pmw-test-no-artwork-has-this-name');await page.locator('#wallpapersGrid .empty-state').waitFor();await page.locator('#wallpaperSearch').fill('');await page.locator('.wa-card-actions').first().waitFor();checks.push('Existing gallery search and reset');
  await cardOverlays();await page.locator('#wallpapersGrid').scrollIntoViewIfNeeded();await shot('gallery-desktop');checks.push('Card names hidden; icon-only actions overlay artwork with 44px targets');
@@ -99,7 +99,7 @@ function gradientPNG(width,height){
  const upload=path.join(output,'original.png');await fs.writeFile(upload,gradientPNG(300,600));await page.locator('#photoInput').setInputFiles(upload);await saved();assert.equal(await page.locator('#exportButton').isDisabled(),false);assert.equal((await project()).width,1000);checks.push('Import failure preserves preset and disables download; upload recovery');
  await open(`${base}/editor/?wallpaper=${portrait.id}&preset=unknown`);await page.getByRole('button',{name:'Retry',exact:true}).waitFor();assert.equal(await page.locator('#exportButton').isDisabled(),true);checks.push('Invalid preset cannot export a blank canvas');
  await page.setViewportSize({width:390,height:844});await open(base+'/');await noOverflow();await shot('home-mobile');
- await open(base+'/#latest-wallpapers');await page.locator('.wa-card-actions').first().waitFor();await noOverflow();await cardOverlays();await page.locator('#wallpapersGrid .wa-card').first().scrollIntoViewIfNeeded();await shot('browse-mobile');
+ await open(base+'/?device=mobile#latest-wallpapers');await page.locator('.wa-card-actions').first().waitFor();await noOverflow();await cardOverlays();await page.locator('#wallpapersGrid .wa-card').first().scrollIntoViewIfNeeded();await shot('browse-mobile');
  await page.locator('[data-wa-action="formats"]').first().click();await noOverflow();await shot('formats-mobile');await page.keyboard.press('Escape');
  failure=false;await open(`${base}/editor/?wallpaper=${portrait.id}&preset=instagram-story`);await saved();await noOverflow();await shot('editor-mobile');
  await page.evaluate(()=>window.PMWTheme.set('dark'));await shot('editor-mobile-dark');checks.push('390px mobile layouts and dark editor');
