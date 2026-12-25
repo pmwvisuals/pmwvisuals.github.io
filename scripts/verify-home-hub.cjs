@@ -139,13 +139,28 @@ const fit=await page.evaluate(()=>{
  for(const row of [desktopRow,phoneRow]){
   const featuredWallpaper=row.locator('a').first();
   const path=await featuredWallpaper.getAttribute('href');
+  const galleryURL=page.url();
   await featuredWallpaper.click();
-  await page.waitForURL(base+path,{waitUntil:'domcontentloaded'});
-  await page.locator('.ws-studio').waitFor();
-  assert.equal(await page.locator('#wallpaperPagePopup').count(),0);
-  await page.goBack({waitUntil:'domcontentloaded'});
-  await page.locator('.wa-card-actions').first().waitFor();
+  await page.frameLocator('#wallpaperPagePopup iframe').locator('.ws-studio').waitFor();
+  assert.equal(await page.locator('#wallpaperPagePopup iframe').getAttribute('src'),base+path);
+  assert.equal(page.url(),galleryURL);
+  await page.getByRole('button',{name:'Close wallpaper'}).click();
+  await page.locator('#wallpaperPagePopup').waitFor({state:'hidden'});
  }
+ // Desktop artwork without a public page uses the same viewer and keeps its download.
+ await page.locator('[data-device-value="desktop"]').click();
+ const fallbackCard=page.locator('#wallpapersGrid .wa-card-link[data-panel-only="true"]').first();
+ await fallbackCard.waitFor();
+ const fallbackURL=page.url();
+ await fallbackCard.click();
+ const fallbackDialog=page.locator('#wallpaperPagePopup[open]');
+ await fallbackDialog.locator('#panelDownload:not(.locked)').waitFor();
+ assert.equal(await fallbackDialog.locator('iframe').count(),0);
+ assert.equal(await fallbackDialog.locator('.wallpaper-popup-direct').isVisible(),false);
+ assert.equal(page.url(),fallbackURL);
+ await page.keyboard.press('Escape');
+ await fallbackDialog.waitFor({state:'hidden'});
+ await page.locator('#wallpaperPanel #panelDownload').waitFor({state:'attached'});
  await creative.getByRole('link',{name:'Make something great YouTube thumbnail'}).click();
  await page.waitForURL('**/editor/**');
  await page.waitForFunction(()=>document.getElementById('saveState')?.textContent==='Saved on this device');

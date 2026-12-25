@@ -10,7 +10,7 @@ export function compactHome(html){
  html=html.replaceAll('href="#screen-fit"','href="/about/#screen-fit"');
  if(!html.includes('/css/home-hub.css'))html=html.replace('</head>','<link rel="stylesheet" href="/css/home-hub.css">\n</head>');
  html=html.replace(/href="\/css\/home-hub\.css[^"]*"/,'href="/css/home-hub.css?v=20261120-wallpaper-rows"');
- html=html.replace(/src="\/js\/site-navigation\.js[^\"]*"/,'src="/js/site-navigation.js?v=20261117-showcase"');
+ html=html.replace(/src="\/js\/site-navigation\.js[^\"]*"/,'src="/js/site-navigation.js?v=in-page-v2"');
  if(!html.includes('class="hub-inline-nav"'))html=html.replace('<div class="nav-actions"', '<div class="hub-inline-nav" role="navigation" aria-label="PMW sections"><a class="hub-toplink is-current" href="#pmw-creative">PMW Creative</a><a class="hub-toplink" href="#browse-wallpapers">PMW Wallpapers</a><a class="hub-toplink" href="/tools/">PMW Tools</a></div><div class="nav-actions"');
  html=html.replace(/(class="hub-toplink is-current" href=")[^"]*(")/,'$1#pmw-creative$2');
  html=html.replace('class="hub-toplink" href="#latest-wallpapers">PMW Wallpapers','class="hub-toplink" href="#browse-wallpapers">PMW Wallpapers');

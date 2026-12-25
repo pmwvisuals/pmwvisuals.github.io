@@ -1,6 +1,6 @@
 (() => {
   // Add wallpaper actions without changing the navigation or page layout.
-  if(document.querySelector('#wallpapersGrid,.ed-grid,.related-grid,#savedWallpaperPreviewStrip'))import('/js/wallpaper-actions.js?v=20261110-page-options').catch(()=>{});
+  if(document.querySelector('#wallpapersGrid,.home-wallpaper-row,.ed-grid,.ed-directory,.related-grid,#savedWallpaperPreviewStrip'))import('/js/wallpaper-actions.js?v=in-page-v2').catch(()=>{});
   const drawer = document.getElementById('pmwSiteMenu');
   const trigger = document.querySelector('.pmw-site-menu-trigger');
   if (!drawer || !trigger) return;

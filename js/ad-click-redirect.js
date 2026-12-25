@@ -19,6 +19,8 @@
     const tools = location.pathname.startsWith('/tools/');
     if (tools && control.matches('a[download][href],#toolDownload[href],.converter-file-download[href]')) return true;
     if (control instanceof HTMLAnchorElement) {
+      // Leave artwork navigation to the in-page viewer when it is mounted.
+      if (document.documentElement.dataset.wallpaperPageView === 'inline') return false;
       return control.origin === location.origin && /^\/wallpapers\/.+\.html$/.test(control.pathname);
     }
     return Boolean(control.closest('.wallpaper-card[data-id]'));

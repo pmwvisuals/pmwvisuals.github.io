@@ -1,6 +1,6 @@
 (() => {
   const adScript = document.createElement('script');
-  adScript.src = new URL('js/ad-click-redirect.js?v=20261204', document.currentScript.src).href;
+  adScript.src = new URL('js/ad-click-redirect.js?v=in-page-v2', document.currentScript.src).href;
   document.head.appendChild(adScript);
   const loadWallpaperToolsPanel = () => {
     if (!document.getElementById('downloadButton')) return;
