@@ -3752,6 +3752,38 @@
       "title": "Blue Dragon above Stormy Ships",
       "board": "Dark Fantasy Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/blue-dragon-above-stormy-ships.html"
+    },
+    "mobile:chatgpt-image-jun-2-2026-10-10-51-pm-euta44": {
+      "pin_id": "1143984742891250903",
+      "posted_at": "2026-12-27T17:01:32.217844+00:00",
+      "device": "mobile",
+      "title": "Stone Sea Arch at Sunset",
+      "board": "Nature Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/nature/01/stone-sea-arch-at-sunset.html"
+    },
+    "mobile:r-d-w-59-pjieou": {
+      "pin_id": "1143984742891251272",
+      "posted_at": "2026-12-27T17:06:35.232855+00:00",
+      "device": "mobile",
+      "title": "Couple Beneath a Pink Blossom Tree",
+      "board": "Romantic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/romantic/01/couple-beneath-a-pink-blossom-tree.html"
+    },
+    "mobile:chatgpt-image-jun-4-2026-06-12-06-pm-1-cn6wv5": {
+      "pin_id": "1143984742891251582",
+      "posted_at": "2026-12-27T17:11:37.027063+00:00",
+      "device": "mobile",
+      "title": "Bright Cosmic Butterfly",
+      "board": "Space and Galaxy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/space-and-galaxy/01/bright-cosmic-butterfly.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-03-42-50-pm-a8p2hi": {
+      "pin_id": "1143984742891251888",
+      "posted_at": "2026-12-27T17:16:38.400327+00:00",
+      "device": "mobile",
+      "title": "Neon Skull with Blue Light",
+      "board": "AMOLED Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/amoled/01/neon-skull-with-blue-light.html"
     }
   },
   "failures": {},
@@ -3816,7 +3848,7 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-26": 8,
-    "2026-12-27": 4
+    "2026-12-27": 8
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3829,5 +3861,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-27T09:21:01.749666+00:00"
+  "updated_at": "2026-12-27T17:16:38.400373+00:00"
 }
