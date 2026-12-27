@@ -3720,6 +3720,38 @@
       "title": "Owl with Glowing Eyes",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/owl-with-glowing-eyes.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-19-15-pm-vcwayd": {
+      "pin_id": "1143984742891224046",
+      "posted_at": "2026-12-27T09:05:56.409478+00:00",
+      "device": "mobile",
+      "title": "Girl in A Mushroom Lantern Village",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/girl-in-a-mushroom-lantern-village.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-54-43-pm-s3ovpz": {
+      "pin_id": "1143984742891224258",
+      "posted_at": "2026-12-27T09:10:58.646208+00:00",
+      "device": "mobile",
+      "title": "Samurai Standing On Blossom Branch at Sunrise",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-standing-on-blossom-branch-at-sunrise.html"
+    },
+    "mobile:d-f-w-48-aedkvy": {
+      "pin_id": "1143984742891224452",
+      "posted_at": "2026-12-27T09:16:00.103329+00:00",
+      "device": "mobile",
+      "title": "Black Panther in a Dark Forest",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/black-panther-in-a-dark-forest.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-23-pm-1-iltwj2": {
+      "pin_id": "1143984742891224654",
+      "posted_at": "2026-12-27T09:21:01.749621+00:00",
+      "device": "mobile",
+      "title": "Blue Dragon above Stormy Ships",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/blue-dragon-above-stormy-ships.html"
     }
   },
   "failures": {},
@@ -3783,7 +3815,8 @@
     "2026-12-23": 8,
     "2026-12-24": 8,
     "2026-12-25": 8,
-    "2026-12-26": 8
+    "2026-12-26": 8,
+    "2026-12-27": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3796,5 +3829,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-26T16:47:09.490919+00:00"
+  "updated_at": "2026-12-27T09:21:01.749666+00:00"
 }
