@@ -3784,6 +3784,38 @@
       "title": "Neon Skull with Blue Light",
       "board": "AMOLED Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/amoled/01/neon-skull-with-blue-light.html"
+    },
+    "mobile:chatgpt-image-jun-10-2026-07-19-02-pm-yafz5p": {
+      "pin_id": "1143984742891304941",
+      "posted_at": "2026-12-28T10:01:55.163066+00:00",
+      "device": "mobile",
+      "title": "White-Haired Girl Above A Blue Crystal City",
+      "board": "Anime Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/anime/01/white-haired-girl-above-a-blue-crystal-city.html"
+    },
+    "mobile:chatgpt-image-jun-6-2026-10-48-51-pm-zzz2ou": {
+      "pin_id": "1143984742891305160",
+      "posted_at": "2026-12-28T10:06:56.599325+00:00",
+      "device": "mobile",
+      "title": "Samurai Before Red Eclipse over Ocean",
+      "board": "Celestial Samurai Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/celestial-samurai/01/samurai-before-red-eclipse-over-ocean.html"
+    },
+    "mobile:d-f-w-49-sfbwyw": {
+      "pin_id": "1143984742891305417",
+      "posted_at": "2026-12-28T10:11:58.088152+00:00",
+      "device": "mobile",
+      "title": "Rainy Lantern Street in an Old Town",
+      "board": "Dark Aesthetic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-aesthetic/01/rainy-lantern-street-in-an-old-town.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-10-15-55-pm-2-ysijwf": {
+      "pin_id": "1143984742891305719",
+      "posted_at": "2026-12-28T10:16:59.804159+00:00",
+      "device": "mobile",
+      "title": "Red Gothic Throne Room",
+      "board": "Dark Fantasy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/red-gothic-throne-room.html"
     }
   },
   "failures": {},
@@ -3848,7 +3880,8 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-26": 8,
-    "2026-12-27": 8
+    "2026-12-27": 8,
+    "2026-12-28": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3861,5 +3894,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-27T17:16:38.400373+00:00"
+  "updated_at": "2026-12-28T10:16:59.804215+00:00"
 }
