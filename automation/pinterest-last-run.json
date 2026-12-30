@@ -1,11 +1,11 @@
 {
   "dry_run": false,
   "catalog_total": 1692,
-  "posted_total": 481,
-  "posted_today": 4,
+  "posted_total": 485,
+  "posted_today": 8,
   "posted_this_run": 4,
   "attempted_this_run": 4,
-  "remaining": 1211,
+  "remaining": 1207,
   "failures_open": 0,
-  "timestamp": "2026-12-30T09:54:44.339192+00:00"
+  "timestamp": "2026-12-30T18:06:40.615017+00:00"
 }
