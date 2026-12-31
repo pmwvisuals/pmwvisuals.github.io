@@ -3880,6 +3880,38 @@
       "title": "Red Gothic Hall with Candles",
       "board": "Dark Fantasy Wallpapers",
       "link": "https://pmwvisuals.com/wallpapers/dark-fantasy/01/red-gothic-hall-with-candles.html"
+    },
+    "mobile:chatgpt-image-jun-2-2026-10-10-57-pm-g5sgiw": {
+      "pin_id": "1143984742891554283",
+      "posted_at": "2026-12-31T09:39:52.543604+00:00",
+      "device": "mobile",
+      "title": "Stormy Ocean Cliffs and Crashing Waves",
+      "board": "Nature Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/nature/01/stormy-ocean-cliffs-and-crashing-waves.html"
+    },
+    "mobile:r-d-w-61-abljgg": {
+      "pin_id": "1143984742891554415",
+      "posted_at": "2026-12-31T09:44:53.549307+00:00",
+      "device": "mobile",
+      "title": "Lotus Meadow under the Milky Way",
+      "board": "Romantic Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/romantic/01/lotus-meadow-under-the-milky-way.html"
+    },
+    "mobile:chatgpt-image-jun-4-2026-06-12-10-pm-igoghp": {
+      "pin_id": "1143984742891554599",
+      "posted_at": "2026-12-31T09:49:55.130601+00:00",
+      "device": "mobile",
+      "title": "Glass City Sphere in Space",
+      "board": "Space and Galaxy Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/space-and-galaxy/01/glass-city-sphere-in-space.html"
+    },
+    "mobile:chatgpt-image-jun-1-2026-03-43-27-pm-t2apbk": {
+      "pin_id": "1143984742891554868",
+      "posted_at": "2026-12-31T09:54:56.742992+00:00",
+      "device": "mobile",
+      "title": "Green and Red Dragons in Battle",
+      "board": "AMOLED Wallpapers",
+      "link": "https://pmwvisuals.com/wallpapers/amoled/01/green-and-red-dragons-in-battle.html"
     }
   },
   "failures": {},
@@ -3946,7 +3978,8 @@
     "2026-12-26": 8,
     "2026-12-27": 8,
     "2026-12-28": 4,
-    "2026-12-30": 8
+    "2026-12-30": 8,
+    "2026-12-31": 4
   },
   "boards": {
     "AMOLED Wallpapers": "1143984811537518000",
@@ -3959,5 +3992,5 @@
     "Space and Galaxy Wallpapers": "1143984811538017098"
   },
   "created_at": "2026-10-06T00:00:00Z",
-  "updated_at": "2026-12-30T18:06:40.612875+00:00"
+  "updated_at": "2026-12-31T09:54:56.743041+00:00"
 }
