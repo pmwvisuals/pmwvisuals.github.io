@@ -2,10 +2,10 @@
   "dry_run": false,
   "catalog_total": 1692,
   "posted_total": 501,
-  "posted_today": 8,
-  "posted_this_run": 4,
-  "attempted_this_run": 4,
+  "posted_today": 0,
+  "posted_this_run": 0,
+  "attempted_this_run": 1,
   "remaining": 1191,
-  "failures_open": 0,
-  "timestamp": "2027-01-01T18:37:06.622985+00:00"
+  "failures_open": 1,
+  "timestamp": "2027-01-02T09:25:38.004117+00:00"
 }
